@@ -25,7 +25,7 @@ const paul = {
     "CPU & GPU Architecture"
   ],
   programming: ["C", "C++", "sometimes Rust"],
-  focus: "Custom tooling & CPU/GPU architecture"
+  focus: "Custom tooling & syscall analysis"
 };
 ```
 
