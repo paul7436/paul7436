@@ -19,14 +19,13 @@ const paul = {
   status: "Final-year Computer Science Engineering Student",
   specialization: "Offensive Security & Red Teaming",
   coreSkills: [
-    "Red Teaming",
-    "Penetration Testing",
+    "Red Team",
+    "Active Directory",
     "Reverse Engineering",
-    "OSINT",
-    "Active Directory Security"
+    "CPU & GPU Architecture"
   ],
-  languages: ["Python", "C", "Bash", "PowerShell"],
-  focus: "Internal network exploitation, CTFs & custom tooling"
+  programming: ["C", "C++", "sometimes Rust"],
+  focus: "Custom tooling & CPU/GPU architecture"
 };
 ```
 
